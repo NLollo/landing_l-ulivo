@@ -30,9 +30,8 @@
 {"@context":"https://schema.org","@type":"Restaurant","name":"L'Ulivo","url":"https://www.example.de/","image":["https://www.example.de/img/brand/logo.jpg","https://www.example.de/img/venue/exterior.jpg"],"logo":"https://www.example.de/img/brand/logo.jpg","description":"L'Ulivo a Lahr: pizzeria, ristorante ed enoteca. Focaccia, pizza al taglio, antipasti e vini italiani con l'ospitalità di una famiglia pugliese.","servesCuisine":["Italian","Pizza","Apulian"],"hasMap":"https://www.google.com/maps/search/?api=1&query=L%27Ulivo+Lahr","address":{"@type":"PostalAddress","addressLocality":"Lahr","addressCountry":"DE"}}
 </script>
 <!-- Font: per essere conformi al GDPR in Germania, scaricare i font e servirli dal proprio server (vedi README). -->
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+<link rel="preload" href="fonts/cormorant-garamond.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/jost.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -172,26 +171,9 @@
         <span>© <span id="yr">2026</span> L'Ulivo · Pizzeria Ristorante Enoteca</span>
         <div class="links">
             <a href="imprint.html">Impressum</a>
-            <a href="privacy.html">Privacy</a>
-            <button class="lnk" type="button" id="ck-open">Impostazioni cookie</button>
         </div>
     </div>
 </footer>
-
-<!-- Banner cookie -->
-<div class="ck" id="ck" role="dialog" aria-modal="false" aria-labelledby="ck-t" aria-describedby="ck-d">
-    <h2 id="ck-t">La tua privacy</h2>
-    <p id="ck-d">Usiamo solo i cookie necessari al funzionamento del sito. Con il tuo consenso utilizziamo anche Google Analytics per capire come viene usato il sito e migliorarlo. Puoi cambiare idea in qualsiasi momento da «Impostazioni cookie». Maggiori informazioni nell'<a href="privacy.html">informativa sulla privacy</a>.</p>
-    <div class="opts">
-        <label class="opt"><span><b>Necessari</b><small>Servono al funzionamento del sito e non possono essere disattivati.</small></span><input type="checkbox" checked disabled></label>
-        <label class="opt"><span><b>Statistica</b><small>Google Analytics: dati anonimi sull'utilizzo del sito, solo con il tuo consenso.</small></span><input type="checkbox" id="ck-stat"></label>
-    </div>
-    <div class="row">
-        <button class="btn alt" type="button" id="ck-reject">Rifiuta tutto</button>
-        <button class="btn alt" type="button" id="ck-custom">Personalizza</button>
-        <button class="btn" type="button" id="ck-all">Accetta tutto</button>
-    </div>
-</div>
 
 <script src="script.js" defer></script>
 </body>
